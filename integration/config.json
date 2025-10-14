@@ -1,0 +1,6 @@
+{
+  "api_url": "http://localhost:5000/api/reconhecimento",
+  "timeout_seconds": 5,
+  "send_on_recognize": true,
+  "min_confidence": 60
+}
