@@ -1,4 +1,4 @@
-# 🧠 Projeto BetGuardian – Sprint 4 (IoT & IoB)
+# BetGuardian · Integração do reconhecimento facial
 
 ### 🎯 Objetivo da Sprint
 Evoluir o projeto de reconhecimento facial feito na Sprint 3, integrando ele de forma prática com o sistema principal do **case BetGuardian**, que aborda o tema de **apostas compulsivas**.
